@@ -43,15 +43,14 @@ User ← Audio Output ← Amazon Nova Sonic ← Tool Results ← Retrieved Conte
 │   ├── server.ts           # Express server implementation
 │   ├── consts.ts           # Constants including tool schemas and configurations
 │   └── types.ts            # TypeScript type definitions
-├── kb/                     # Knowledge Base source files
-│   └── books/              # Book-related documents for KB
+├── kb/                     # Knowledge base documents
 └── tsconfig.json           # TypeScript configuration
 ```
 
 ## Setting Up the Knowledge Base
 
 ### Prerequisites
-- Node.js (v14 or higher)
+- Node.js and Bun
 - AWS Account with Bedrock access
 - AWS CLI configured with appropriate credentials
 - Modern web browser with WebAudio API support
@@ -80,7 +79,7 @@ Before running the application, you must create a Knowledge Base in Amazon Bedro
    - Once created, note your Knowledge Base ID for the next step
 
 5. **Update Application Configuration**:
-   - Open `src/client.ts` (around line 280)
+   - Open [the Bedrock client](src/client.ts)
    - Replace the placeholder with your actual Knowledge Base ID:
 
 ```typescript
@@ -116,8 +115,8 @@ const KNOWLEDGE_BASE_ID = 'YOUR_KB_ID_HERE';
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
-cd <repository-name>
+git clone https://github.com/ali-aljufairi/speeh2speachaws.git
+cd speeh2speachaws
 ```
 
 2. Install dependencies:
@@ -197,7 +196,7 @@ bun start | grep "Knowledge Base"
 
 To enhance the knowledge base with additional book information:
 
-1. Add new book-related documents (PDF, TXT, or other supported formats) to the `kb/books/` directory
+1. Add new book-related documents (PDF, TXT, or other supported formats) to the `kb/` directory
 2. Upload these documents to your knowledge base in the AWS Bedrock console
 3. No code changes are needed as long as you're using the same knowledge base ID
 
