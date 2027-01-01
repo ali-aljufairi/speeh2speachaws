@@ -121,7 +121,7 @@ cd speeh2speachaws
 
 2. Install dependencies:
 ```bash
-bun install
+pnpm install
 ```
 
 3. Configure AWS credentials:
@@ -132,14 +132,14 @@ aws configure --profile bedrock-test
 
 4. Build the TypeScript code:
 ```bash
-bun run build
+pnpm build
 ```
 
 ## Running the Application
 
 1. Start the server:
 ```bash
-bun start
+pnpm start
 ```
 
 2. Open your browser:
@@ -168,7 +168,7 @@ To verify the Knowledge Base integration is working correctly:
 3. Check server logs to see knowledge base retrieval in action:
 ```bash
 # View logs with knowledge base queries
-bun start | grep "Knowledge Base"
+pnpm start | grep "Knowledge Base"
 ```
 
 ## Troubleshooting Knowledge Base Issues
